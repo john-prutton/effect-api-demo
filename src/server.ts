@@ -4,8 +4,8 @@ import * as HttpApiBuilder from "effect/unstable/httpapi/HttpApiBuilder"
 import * as HttpApiEndpoint from "effect/unstable/httpapi/HttpApiEndpoint"
 import * as HttpApiGroup from "effect/unstable/httpapi/HttpApiGroup"
 
-import { UserNotFoundError } from "@/errors.js"
-import { UserSchema } from "@/schema.js"
+import { UserNotFoundError } from "./errors.js"
+import { UserSchema } from "./schema.js"
 
 export class UserApi extends HttpApiGroup.make("user")
 	.add(

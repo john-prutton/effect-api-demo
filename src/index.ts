@@ -9,9 +9,9 @@ import * as NodeRuntime from "@effect/platform-node/NodeRuntime"
 
 import { createServer } from "node:http"
 
-import { ApiClient } from "@/client.js"
-import { UserApiLive } from "@/implementation.js"
-import { ApiLive } from "@/server.js"
+import { ApiClient } from "./client.js"
+import { UserApiLive } from "./implementation.js"
+import { ApiLive } from "./server.js"
 
 const FileSystem = NodeFileSystem.layer
 

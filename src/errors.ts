@@ -1,6 +1,6 @@
 import * as Schema from "effect/Schema"
 
-import { UserSchema } from "@/schema.js"
+import { UserSchema } from "./schema.js"
 
 export class UserNotFoundError extends Schema.TaggedErrorClass<UserNotFoundError>()(
 	"UserNotFound",

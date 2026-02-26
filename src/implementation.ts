@@ -1,9 +1,9 @@
 import * as Effect from "effect/Effect"
 import * as HttpApiBuilder from "effect/unstable/httpapi/HttpApiBuilder"
 
-import { UserNotFoundError } from "@/errors.js"
-import type { User } from "@/schema.js"
-import { Api } from "@/server.js"
+import { UserNotFoundError } from "./errors.js"
+import type { User } from "./schema.js"
+import { Api } from "./server.js"
 
 const users = new Map<User["id"], User>([
 	["john1", { id: "john1", name: "John" }],
